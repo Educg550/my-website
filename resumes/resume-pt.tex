@@ -1,0 +1,161 @@
+%-------------------------------------------------------------------------------
+% Eduardo Cruz Guedes - Currículo (PT-BR)
+%
+% Regra rígida: uma página. Se passar disso, corte conteúdo -- nunca reduza a
+% fonte, as margens ou o espaçamento.
+%-------------------------------------------------------------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\definecolor{linkblue}{HTML}{2A5DB0}
+\hypersetup{colorlinks=true,urlcolor=linkblue,linkcolor=linkblue}
+\usepackage{fancyhdr}
+\usepackage{multirow}
+
+% deterministic output: drop timestamps, PTEX.* info and the trailer /ID
+% (pdfTeX primitives; pair with SOURCE_DATE_EPOCH=0 FORCE_SOURCE_DATE=1)
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=-1
+\pdftrailerid{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\renewcommand{\labelitemii}{$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \multirow{2}{*}{\textbf{{\Huge Eduardo Cruz Guedes}}} & \small S\~ao Paulo, Brasil \\
+   & \small \href{mailto:eduardo9cruz@outlook.com}{eduardo9cruz@outlook.com} \\
+   & \small \href{https://linkedin.com/in/educg550}{linkedin.com/in/educg550} \\
+   & \small \href{https://github.com/Educg550}{github.com/Educg550} \\
+   & \small \href{https://educg550.vercel.app}{educg550.vercel.app} \\
+\end{tabular*}
+\vspace{4pt}
+
+%-----------SUMMARY-----------------
+\section{Resumo}
+\small Engenheiro de software com mais de 3 anos de experi\^encia em agentes de IA, automa\c{c}\~ao de backend e frontend, sempre em empresas com usu\'arios fora do Brasil.
+\vspace{2pt}
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Compet\^encias T\'ecnicas}
+\small Python $\cdot$ TypeScript $\cdot$ JavaScript $\cdot$ C++ $\cdot$ React $\cdot$ Next.js $\cdot$ Node.js $\cdot$ Docker $\cdot$ Git $\cdot$ AWS $\cdot$ Azure $\cdot$ MCP $\cdot$ RAG
+\vspace{2pt}
+
+%-----------EDUCATION-----------------
+\section{Forma\c{c}\~ao Acad\^emica}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Universidade de S\~ao Paulo (USP)}{S\~ao Paulo, Brasil}
+    {Bacharelado em Ci\^encia da Computa\c{c}\~ao}{jan. 2022 -- jul. 2027}
+  \resumeItemListStart
+    \resumeItem{\href{https://educg550.github.io/tcc/}{TCC} sobre um pipeline multiagente baseado em TDD para gera\c{c}\~ao de c\'odigo, verificado por Computer Using Agents. Orienta\c{c}\~ao no IME-USP e na Universidade do Porto.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Experi\^encia Profissional}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Opus Software}{S\~ao Paulo, Brasil}
+    {Estagi\'ario em Engenharia de Software, GenAI \& Inova\c{c}\~ao}{ago. 2025 -- atual}
+  \resumeItemListStart
+    \resumeItem{Desenvolvi a prova de conceito que fez um agente baseado em LLM usado por analistas financeiros produzir sa\'idas determin\'isticas, prontas para c\'elulas de planilha. A solu\c{c}\~ao eliminou cerca de 5 minutos de c\'opia e colagem manual por consulta para aproximadamente 100 analistas.}
+    \resumeItem{Trabalho com agentes de LLM constru\'idos com OpenAI, Claude e Gemini, em Python e Docker, usando MCP e RAG.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {BTG Pactual}{S\~ao Paulo, Brasil}
+    {Estagi\'ario de Ver\~ao em Automa\c{c}\~ao, Back Office}{set. 2024 -- fev. 2025}
+  \resumeItemListStart
+    \resumeItem{Substitu\'i as planilhas manuais da equipe de cr\'edito por uma rotina agendada em Python. A produtividade por analista aumentou cerca de 30\%.}
+    \resumeItem{Entreguei uma calculadora para um fundo previdenci\'ario e seu relat\'orio automatizado dentro do prazo de duas semanas em que o fundo precisava ser acompanhado.}
+    \resumeItem{Desenvolvi as automa\c{c}\~oes em Python com pandas e openpyxl e levantei os requisitos diretamente com as mesas usu\'arias.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {TripleTen}{Newburyport, MA, EUA (remoto)}
+    {Mentor de Revis\~ao de C\'odigo}{mar. 2023 -- set. 2024}
+  \resumeItemListStart
+    \resumeItem{Revisei de ponta a ponta projetos do bootcamp de desenvolvimento web em React, JavaScript, Node.js e APIs REST, em ingl\^es, espanhol e portugu\^es.}
+    \resumeItem{Fiz a segunda revis\~ao do feedback de outros revisores e os orientei sobre o que observar.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Rocket.Chat}{S\~ao Paulo, Brasil}
+    {Estagi\'ario de Ver\~ao em Frontend Engineering}{jan. 2023 -- mar. 2023}
+  \resumeItemListStart
+    \resumeItem{Entreguei corre\c{c}\~oes em React, TypeScript e Node.js para uma plataforma de comunica\c{c}\~ao de c\'odigo aberto. Participei de reuni\~oes di\'arias em ingl\^es e apresentei para toda a equipe de engenharia.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\section{Projetos \& C\'odigo Aberto}
+\resumeItemListStart
+  \resumeItem{\href{https://invent.kde.org/noteducg}{\textbf{Kdenlive (KDE)}}: implementei corre\c{c}\~oes em C++/Qt incorporadas \`a linha do tempo e ao painel de projetos do editor de v\'ideo, al\'em de triar issues e discutir UX com mantenedores.}
+  \resumeItem{\href{https://marketplace.visualstudio.com/items?itemName=eduardo-guedes.vscode-envoy}{\textbf{vscode-envoy}}: publiquei uma extens\~ao do VS Code para compartilhar arquivos \texttt{.env} com seguran\c{c}a. \href{https://github.com/Educg550/vscode-envoy}{(c\'odigo-fonte)}}
+  \resumeItem{\textbf{Upstream}: contribui\c{c}\~oes incorporadas ao Neovim, FastMCP e LibreChat.}
+\resumeItemListEnd
+
+%-----------CERTIFICATIONS-----------------
+\section{Certifica\c{c}\~oes \& Idiomas}
+\resumeItemListStart
+  \resumeItem{\textbf{Certifica\c{c}\~oes}: \href{https://cert.efset.org/EBGnwj}{EF SET English C2 Proficient, 71/100}; Red Hat OpenShift Development I (DO188); Generative AI Fundamentals.}
+  \resumeItem{\textbf{Idiomas}: Portugu\^es (nativo), Espanhol (nativo), Ingl\^es (fluente).}
+\resumeItemListEnd
+
+%-------------------------------------------
+\end{document}
