@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# resume: versiona so a fonte (resume.tex); o PDF publicado vive em public/
+resumes/raw/
+resumes/**/*.md
+resumes/*.pdf
+resumes/*.aux
+resumes/*.log
+resumes/*.out

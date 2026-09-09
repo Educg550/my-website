@@ -1,0 +1,161 @@
+%-------------------------------------------------------------------------------
+% Eduardo Cruz Guedes - Resume (EN)
+%
+% Hard rule: one page. If it overflows, cut content -- never shrink the font,
+% the margins or the spacing.
+%-------------------------------------------------------------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\definecolor{linkblue}{HTML}{2A5DB0}
+\hypersetup{colorlinks=true,urlcolor=linkblue,linkcolor=linkblue}
+\usepackage{fancyhdr}
+\usepackage{multirow}
+
+% deterministic output: drop timestamps, PTEX.* info and the trailer /ID
+% (pdfTeX primitives; pair with SOURCE_DATE_EPOCH=0 FORCE_SOURCE_DATE=1)
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=-1
+\pdftrailerid{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\renewcommand{\labelitemii}{$\bullet$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \multirow{2}{*}{\textbf{{\Huge Eduardo Cruz Guedes}}} & \small S\~ao Paulo, Brazil \\
+   & \small \href{mailto:eduardo9cruz@outlook.com}{eduardo9cruz@outlook.com} \\
+   & \small \href{https://linkedin.com/in/educg550}{linkedin.com/in/educg550} \\
+   & \small \href{https://github.com/Educg550}{github.com/Educg550} \\
+   & \small \href{https://educg550.vercel.app}{educg550.vercel.app} \\
+\end{tabular*}
+\vspace{4pt}
+
+%-----------SUMMARY-----------------
+\section{Summary}
+\small Software engineer with 3+ years across AI agents, backend automation and frontend, all of it at companies with users outside Brazil.
+\vspace{2pt}
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Technical Skills}
+\small Python $\cdot$ TypeScript $\cdot$ JavaScript $\cdot$ C++ $\cdot$ React $\cdot$ Next.js $\cdot$ Node.js $\cdot$ Docker $\cdot$ Git $\cdot$ AWS $\cdot$ Azure $\cdot$ MCP $\cdot$ RAG
+\vspace{2pt}
+
+%-----------EDUCATION-----------------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University of S\~ao Paulo (USP)}{S\~ao Paulo, Brazil}
+    {B.Sc. Computer Science}{Jan 2022 -- Jul 2027}
+  \resumeItemListStart
+    \resumeItem{\href{https://educg550.github.io/tcc/}{Thesis} on a TDD-based multi-agent pipeline for code generation, checked by Computer Using Agents. Advised at IME-USP and the University of Porto.}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Opus Software}{S\~ao Paulo, Brazil}
+    {Software Engineer Intern, GenAI \& Innovation}{Aug 2025 -- Present}
+  \resumeItemListStart
+    \resumeItem{Built the proof of concept that made a financial analyst LLM agent return deterministic, cell-ready output. It cut about 5 minutes of manual copy-paste per query for roughly 100 analysts.}
+    \resumeItem{Works on LLM agents built with OpenAI, Claude and Gemini, in Python and Docker, with MCP and RAG.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {BTG Pactual}{S\~ao Paulo, Brazil}
+    {Automation Intern, Back Office}{Sep 2024 -- Feb 2025}
+  \resumeItemListStart
+    \resumeItem{Replaced the credit team's manual spreadsheets with a scheduled Python job. Output per analyst rose about 30\%.}
+    \resumeItem{Delivered a social security fund calculator and its automated report inside the two-week window the fund had to be tracked.}
+    \resumeItem{Wrote the automations in Python with pandas and openpyxl, and took requirements straight from the desks that used them.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {TripleTen}{Newburyport, MA, USA (remote)}
+    {Code Review Mentor}{Mar 2023 -- Sep 2024}
+  \resumeItemListStart
+    \resumeItem{Reviewed web development bootcamp projects front to back in React, JavaScript, Node.js and REST APIs, in English, Spanish and Portuguese.}
+    \resumeItem{Ran double reviews over other reviewers' feedback and mentored them on what to catch.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Rocket.Chat}{S\~ao Paulo, Brazil}
+    {Frontend Engineering Intern}{Jan 2023 -- Mar 2023}
+  \resumeItemListStart
+    \resumeItem{Shipped React, TypeScript and Node.js fixes to an open source communications platform. Ran dailies in English and presented to the whole engineering org.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\section{Projects \& Open Source}
+\resumeItemListStart
+  \resumeItem{\href{https://invent.kde.org/noteducg}{\textbf{Kdenlive (KDE)}}: merged C++/Qt fixes to the video editor's timeline and project bin, plus issue triage and UX discussion with maintainers.}
+  \resumeItem{\href{https://marketplace.visualstudio.com/items?itemName=eduardo-guedes.vscode-envoy}{\textbf{vscode-envoy}}: published VS Code extension for sharing \texttt{.env} files securely. \href{https://github.com/Educg550/vscode-envoy}{(source)}}
+  \resumeItem{\textbf{Upstream}: merged contributions to Neovim, FastMCP and LibreChat.}
+\resumeItemListEnd
+
+%-----------CERTIFICATIONS-----------------
+\section{Certifications \& Languages}
+\resumeItemListStart
+  \resumeItem{\textbf{Certifications}: EF SET English C2 Proficient, 71/100 (2023); Red Hat OpenShift Development I (DO188); Generative AI Fundamentals.}
+  \resumeItem{\textbf{Languages}: Portuguese (native), Spanish (native), English (fluent).}
+\resumeItemListEnd
+
+%-------------------------------------------
+\end{document}

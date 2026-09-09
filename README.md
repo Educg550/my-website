@@ -21,6 +21,7 @@ npm run dev
 - `npm run build` - production build
 - `npm run lint` - Biome lint
 - `npm run format` - Biome format (write)
+- `make resume` - rebuild `public/resume.pdf` from `resumes/resume.tex` (commit the PDF)
 
 ## Deployment
 
